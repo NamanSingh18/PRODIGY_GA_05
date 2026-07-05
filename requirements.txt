@@ -1,0 +1,6 @@
+tensorflow
+tensorflow-hub
+matplotlib
+numpy
+Pillow
+requests
